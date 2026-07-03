@@ -1,0 +1,20 @@
+{
+  "name": "someones-here-backend",
+  "version": "0.1.0",
+  "description": "Real-time chat + auth backend for the someone's here support platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^11.1.2",
+    "nanoid": "^3.3.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
